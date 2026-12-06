@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/zohoverify/verifyforzoho.html",
+      "destination": "/zohoverify/verifyforzoho"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
