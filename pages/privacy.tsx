@@ -1,6 +1,7 @@
 import React from 'react';
 import Seo from '../src/components/Seo';
 import Layout from '../src/components/Layout';
+import { site } from '../src/data/site';
 
 const PrivacyPolicy: React.FC = () => {
   return (
@@ -137,7 +138,7 @@ const PrivacyPolicy: React.FC = () => {
                 </p>
                 <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg">
                   <p className="text-gray-700 dark:text-gray-300">
-                    Email: daorbit2k25@gmail.com<br />
+                    Email: {site.email}<br />
                     Website: www.daorbit.in
                   </p>
                 </div>

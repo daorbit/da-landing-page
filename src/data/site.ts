@@ -2,7 +2,7 @@ export const site = {
   name: "DA Orbit",
   legalName: "DA Orbit",
   url: "https://www.daorbit.in",
-  email: "daorbit2k25@gmail.com",
+  email: "ask@daorbit.in",
   location: "Delhi, India",
   googleReviews: "https://share.google/VvkTNJA4KS8LECE1f",
   description:
